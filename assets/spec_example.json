@@ -1,0 +1,26 @@
+{
+  "motor": {
+    "peak_force_N": 118.4,
+    "continuous_force_N": 38.3,
+    "peak_current_A": 7.5,
+    "continuous_current_A": 2.5,
+    "phase_resistance_ohm": 2.5,
+    "phase_inductance_mH": 5.4,
+    "slider_mass_kg": 0.75,
+    "pole_pitch_mm": 20,
+    "max_speed_mm_s": 1000,
+    "has_temp_sensor": false,
+    "back_emf_Vpeak_per_mps": 12.5,
+    "magnetic_attraction_N": 184,
+    "dc_bus_voltage_V": 27.74
+  },
+  "encoder": {
+    "type": "BiSS-C",
+    "resolution_um": 1,
+    "bits": 26
+  },
+  "drive": {
+    "peak_current_A": 12.728,
+    "continuous_current_A": 4.2
+  }
+}
